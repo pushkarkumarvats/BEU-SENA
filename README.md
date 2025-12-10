@@ -2,7 +2,7 @@
 
 > **By Students, For Students** ✨
 
-A fast and secure result portal for **Bihar Engineering University (BEU)** students. Access your examination results, batch rankings, and academic analytics instantly.
+A fast and secure result portal for **BEU** students. Access your examination results, batch rankings, and academic analytics instantly.
 
 ---
 
